@@ -431,6 +431,7 @@ _MULTIMODAL_MODELS = {
         "Qwen3OmniMoeThinkerForConditionalGeneration",
     ),
     "Qwen3VLForConditionalGeneration": ("qwen3_vl", "Qwen3VLForConditionalGeneration"),  # noqa: E501
+    "Qwen3VLForConditionalGenerationWithDyMU": ("dymu.qwen3_vl_dymu", "Qwen3VLForConditionalGenerationWithDyMU"),  # noqa: E501
     "Qwen3VLMoeForConditionalGeneration": (
         "qwen3_vl_moe",
         "Qwen3VLMoeForConditionalGeneration",
